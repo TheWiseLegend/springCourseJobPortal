@@ -297,3 +297,4 @@ docker run -p 3306:3306 \
 -e MYSQL_DATABASE=jobportal \
 -v /Users/eazybytes/Desktop/jobportal-data:/var/lib/mysql \
 -d mysql# springCourseJobPortal
+# springCourseJobPortal
