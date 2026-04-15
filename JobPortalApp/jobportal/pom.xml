@@ -132,7 +132,7 @@
 	</dependencies>
 
 	<build>
-		<finalName>jobportal-aws-deployment</finalName>
+<!--		<finalName>jobportal-aws-deployment</finalName>-->
 		<plugins>
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
